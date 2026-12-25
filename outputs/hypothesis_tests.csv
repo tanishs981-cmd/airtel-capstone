@@ -1,0 +1,6 @@
+test_id,description,statistic,df,p_value,decision
+T1,One-sample t-test vs 24h,7.3042,3491,3.4391931805542524e-13,reject_H0
+T2,Two-sample weekday vs weekend,-1.3413,3490,0.17990432259572067,fail_to_reject_H0
+T3,Paired t-test agents before vs after,4.819,29,4.194968268798847e-05,reject_H0
+T4,One-way ANOVA across 4 metro cities,12.3812,3,4.9639262232253783e-08,reject_H0
+T5,Chi-square test city vs channel,42.3908,6,1.53930138850566e-07,reject_H0
